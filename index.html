@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+  <header class="header">
+    <div class="header__container">
+      <a href="#" class="header__logo">
+        <span class="logo__hide-part">oper</span>
+        <span class="logo__on-part">on</span>
+      </a>
+      
+      <nav class="header__nav">
+        <a href="#solutions" class="nav-link" data-i18n="nav.solutions">Solutions</a>
+        <a href="#advantage" class="nav-link" data-i18n="nav.advantage">Advantage</a>
+        <a href="#portfolio" class="nav-link" data-i18n="nav.case_study">Case Study</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="header__lang">
+          <button class="lang-current">
+            <span>EN</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="lang-dropdown">
+            <a href="#" class="lang-option active">EN</a>
+            <a href="#" class="lang-option">DE</a>
+            <a href="#" class="lang-option">AZ</a>
+            <a href="#" class="lang-option">RU</a>
+          </div>
+        </div>
+        <a href="#contact" class="header__btn" data-i18n="nav.contact">Contact Us</a>
+      </div>
+
+      <!-- Burger Menu Trigger -->
+      <button class="header__burger" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+      <div class="mobile-menu__container">
+        <nav class="mobile-menu__nav">
+          <a href="#solutions" class="mobile-nav-link" data-i18n="nav.solutions">Solutions</a>
+          <a href="#advantage" class="mobile-nav-link" data-i18n="nav.advantage">Advantage</a>
+          <a href="#portfolio" class="mobile-nav-link" data-i18n="nav.case_study">Case Study</a>
+        </nav>
+        
+        <div class="mobile-menu__actions">
+          <div class="mobile-menu__lang">
+            <p class="mobile-lang-title" data-i18n="nav.select_lang">Select Language</p>
+            <div class="mobile-lang-options">
+              <a href="#" class="mobile-lang-btn active">EN</a>
+              <a href="#" class="mobile-lang-btn">DE</a>
+              <a href="#" class="mobile-lang-btn">AZ</a>
+              <a href="#" class="mobile-lang-btn">RU</a>
+            </div>
+          </div>
+          <a href="#contact" class="mobile-menu__btn" data-i18n="nav.contact">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title" data-i18n="hero.title">
+          Streamline operations. Accelerate growth.
+        </h1>
+        <p class="hero__subtitle" data-i18n="hero.subtitle">
+          We sit at the crossroads of lean methodology and intelligent automation — optimizing your entire value chain from process to product.
+        </p>
+      </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="solutions" id="solutions">
+      <div class="solutions__container">
+        <!-- Left side (Image Background + Text) -->
+        <div class="solutions__left">
+        <div class="solutions__left-bg" style="background-image: url('lean_bg.png');"></div>
+        <div class="solutions__left-content">
+          <h2 class="solutions__title" data-i18n="solutions.title">Solutions</h2>
+          <p class="solutions__description" data-i18n="solutions.description">
+            Whether you need to streamline existing workflows, digitize operations, or implement cutting-edge AI, Operon provides the expertise and frameworks to accelerate your transformation journey.
+          </p>
+        </div>
+      </div>
+      
+      <!-- Right side (Tabs and Content) -->
+      <div class="solutions__right">
+        <!-- Tabs Header -->
+          <div class="solutions__tabs-header">
+            <button class="tab-btn active" data-tab="lean" data-image="lean_bg.png" data-i18n="solutions.tab_lean">Lean Methodology</button>
+            <button class="tab-btn" data-tab="digitalization" data-image="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=2426" data-i18n="solutions.tab_digital">Digitalization</button>
+            <button class="tab-btn" data-tab="ai" data-image="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=2532" data-i18n="solutions.tab_ai">AI Enablement</button>
+          </div>
+        
+        <!-- Tabs Content -->
+        <div class="solutions__tabs-content">
+          
+          <!-- Lean methodology -->
+          <div class="tab-pane active" id="tab-lean">
+            <h3 class="tab-pane__title" data-i18n="solutions.lean_title">Optimize Your Core Processes</h3>
+            <div class="features-grid">
+              
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                </div>
+                <h4 class="feature-title" data-i18n="solutions.lean_feat1_title">Process Mapping</h4>
+                <p class="feature-desc" data-i18n="solutions.lean_feat1_desc">End-to-end value stream analysis to identify bottlenecks and eliminate waste.</p>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </div>
+                <h4 class="feature-title" data-i18n="solutions.lean_feat2_title">Cycle Time Reduction</h4>
+                <p class="feature-desc" data-i18n="solutions.lean_feat2_desc">Accelerate delivery without sacrificing quality standards across your operations.</p>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h4 class="feature-title" data-i18n="solutions.lean_feat3_title">Team Capability</h4>
+                <p class="feature-desc" data-i18n="solutions.lean_feat3_desc">Train and empower your workforce in continuous improvement principles.</p>
+              </div>
+              
+            </div>
+          </div>
+
+          <!-- Digitalization -->
+          <div class="tab-pane" id="tab-digitalization">
+            <h3 class="tab-pane__title" data-i18n="solutions.digital_title">Modernize Your Operations</h3>
+            <div class="features-grid">
+              
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </div>
+                <h4 class="feature-title" data-i18n="solutions.digital_feat1_title">System Integration</h4>
+                <p class="feature-desc" data-i18n="solutions.digital_feat1_desc">Connect disparate systems to create unified, streamlined data workflows.</p>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                </div>
+                <h4 class="feature-title" data-i18n="solutions.digital_feat2_title">Data Architecture</h4>
+                <p class="feature-desc" data-i18n="solutions.digital_feat2_desc">Build robust infrastructures to manage, clean, and access critical business data.</p>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                </div>
+                <h4 class="feature-title" data-i18n="solutions.digital_feat3_title">Predictive Analytics</h4>
+                <p class="feature-desc" data-i18n="solutions.digital_feat3_desc">Leverage business intelligence tools to shift from reactive to proactive strategies.</p>
+              </div>
+              
+            </div>
+          </div>
+
+          <!-- AI Enablement -->
+          <div class="tab-pane" id="tab-ai">
+            <h3 class="tab-pane__title" data-i18n="solutions.ai_title">Accelerate with Intelligence</h3>
+            <div class="features-grid">
+              
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/><line x1="8" y1="16" x2="8" y2="16"/><line x1="16" y1="16" x2="16" y2="16"/></svg>
+                </div>
+                <h4 class="feature-title" data-i18n="solutions.ai_feat1_title">AI Automation</h4>
+                <p class="feature-desc" data-i18n="solutions.ai_feat1_desc">Deploy intelligent agents to automate repetitive, high-volume tasks.</p>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                </div>
+                <h4 class="feature-title" data-i18n="solutions.ai_feat2_title">Generative AI</h4>
+                <p class="feature-desc" data-i18n="solutions.ai_feat2_desc">Enhance content creation, document analysis, and customer interaction capabilities.</p>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                </div>
+                <h4 class="feature-title" data-i18n="solutions.ai_feat3_title">Custom ML Models</h4>
+                <p class="feature-desc" data-i18n="solutions.ai_feat3_desc">Develop bespoke machine learning solutions tailored to your unique operational bottlenecks.</p>
+              </div>
+              
+            </div>
+          </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Advantage Section -->
+    <section class="advantage" id="advantage">
+      <div class="advantage__container">
+        <div class="advantage__card">
+          <div class="advantage__left">
+            <h2 class="advantage__title" data-i18n="advantage.title">The Operon<br>advantage</h2>
+            <p class="advantage__desc" data-i18n="advantage.description">
+              Infrastructure and strategies engineered not just for your current bottlenecks, but for what your business will demand next. Operon's vertical integration of lean continuous improvement and intelligent AI automation empowers you to scale faster, accelerate time to market, and build a lasting competitive edge.
+            </p>
+          </div>
+          <div class="advantage__right">
+            
+            <div class="advantage__item">
+              <div class="advantage__icon">
+                <!-- Stacked panels to represent optimization, resembling a flat grid or factory floor -->
+                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                  <polyline points="7.5 4.21 12 6.81 16.5 4.21"></polyline>
+                  <polyline points="7.5 19.79 7.5 14.6 3 12"></polyline>
+                  <polyline points="21 12 16.5 14.6 16.5 19.79"></polyline>
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                  <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                </svg>
+              </div>
+              <h3 class="advantage__item-title" data-i18n="advantage.item1_title">END-TO-END OPTIMIZATION</h3>
+              <p class="advantage__item-desc" data-i18n="advantage.item1_desc">Purpose-built frameworks designed by experts bridging high-performance infrastructure with lean factory-floor discipline.</p>
+            </div>
+
+            <div class="advantage__item">
+              <div class="advantage__icon">
+                <!-- Globe with grids for tomorrow-ready / scalability -->
+                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <h3 class="advantage__item-title" data-i18n="advantage.item2_title">TOMORROW-READY</h3>
+              <p class="advantage__item-desc" data-i18n="advantage.item2_desc">Future-proof your growth with scalable, interconnected digital platforms built on robust operational foundations.</p>
+            </div>
+
+            <div class="advantage__item">
+              <div class="advantage__icon">
+                <!-- Data server stack / metrics for measurable impact -->
+                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2" ry="2"></rect>
+                  <path d="M6 8h.01"></path>
+                  <path d="M10 8h.01"></path>
+                  <path d="M14 8h.01"></path>
+                  <path d="M18 8h.01"></path>
+                  <path d="M6 12h.01"></path>
+                  <path d="M10 12h.01"></path>
+                  <path d="M14 12h.01"></path>
+                  <path d="M18 12h.01"></path>
+                  <path d="M6 16h.01"></path>
+                  <path d="M10 16h.01"></path>
+                  <path d="M14 16h.01"></path>
+                  <path d="M18 16h.01"></path>
+                </svg>
+              </div>
+              <h3 class="advantage__item-title" data-i18n="advantage.item3_title">MEASURABLE IMPACT</h3>
+              <p class="advantage__item-desc" data-i18n="advantage.item3_desc">Gain true operational efficiency and absolute reliability, supported by data-driven insights and meticulous execution.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+      <div class="portfolio__container">
+        <h2 class="portfolio__section-title" data-i18n="portfolio.title">Case Studies</h2>
+        <div class="portfolio__grid">
+          
+          <!-- CARD 1 — PRODUCTION -->
+          <div class="portfolio-card">
+            <div class="portfolio-card__header">
+              <div class="portfolio-card__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M3 7v14"/><path d="M21 7v14"/><path d="M3 7l4-4 4 4 4-4 4 4 2 2"/><path d="M11 21v-8a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v8"/><path d="M19 21v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/></svg>
+              </div>
+              <span class="portfolio-card__category" data-i18n="portfolio.card1_cat">PRODUCTION</span>
+            </div>
+            <h3 class="portfolio-card__title" data-i18n="portfolio.card1_title">Factory Performance System</h3>
+            <p class="portfolio-card__problem" data-i18n="portfolio.card1_problem">Limited visibility into production and downtime across multiple lines.</p>
+            <div class="portfolio-card__divider"></div>
+            <p class="portfolio-card__detail" data-i18n="portfolio.card1_detail">Production data was fragmented and not actionable. Implemented real-time tracking and performance dashboards across lines.</p>
+            <div class="portfolio-card__divider"></div>
+            <div class="portfolio-card__kpi-results" data-i18n="portfolio.card1_kpi">+15% output · -20% downtime</div>
+          </div>
+
+          <!-- CARD 2 — FIELD OPERATIONS -->
+          <div class="portfolio-card">
+            <div class="portfolio-card__header">
+              <div class="portfolio-card__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2" ry="2"/><path d="M16 8l4 4-4 4"/><path d="M16 12h5"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              </div>
+              <span class="portfolio-card__category" data-i18n="portfolio.card2_cat">FIELD OPERATIONS</span>
+            </div>
+            <h3 class="portfolio-card__title" data-i18n="portfolio.card2_title">Machine Allocation System</h3>
+            <p class="portfolio-card__problem" data-i18n="portfolio.card2_problem">Inefficient deployment of machinery across distributed locations.</p>
+            <div class="portfolio-card__divider"></div>
+            <p class="portfolio-card__detail" data-i18n="portfolio.card2_detail">Machines were idle in some areas while overloaded in others. Introduced GPS-based tracking and dynamic dispatch system.</p>
+            <div class="portfolio-card__divider"></div>
+            <div class="portfolio-card__kpi-results" data-i18n="portfolio.card2_kpi">-30% idle time · +18% utilization</div>
+          </div>
+
+          <!-- CARD 3 — WORKFORCE -->
+          <div class="portfolio-card">
+            <div class="portfolio-card__header">
+              <div class="portfolio-card__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <span class="portfolio-card__category" data-i18n="portfolio.card3_cat">WORKFORCE</span>
+            </div>
+            <h3 class="portfolio-card__title" data-i18n="portfolio.card3_title">Workforce Coordination System</h3>
+            <p class="portfolio-card__problem" data-i18n="portfolio.card3_problem">Misalignment between staffing, planning, and execution.</p>
+            <div class="portfolio-card__divider"></div>
+            <p class="portfolio-card__detail" data-i18n="portfolio.card3_detail">Workforce planning was disconnected from operational demand. Implemented structured planning and task coordination workflows.</p>
+            <div class="portfolio-card__divider"></div>
+            <div class="portfolio-card__kpi-results" data-i18n="portfolio.card3_kpi">+18% execution efficiency</div>
+          </div>
+
+          <!-- CARD 4 — PLANNING -->
+          <div class="portfolio-card">
+            <div class="portfolio-card__header">
+              <div class="portfolio-card__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </div>
+              <span class="portfolio-card__category" data-i18n="portfolio.card4_cat">PLANNING</span>
+            </div>
+            <h3 class="portfolio-card__title" data-i18n="portfolio.card4_title">Forecasting & Planning Model</h3>
+            <p class="portfolio-card__problem" data-i18n="portfolio.card4_problem">Reactive planning driven by inconsistent and delayed data.</p>
+            <div class="portfolio-card__divider"></div>
+            <p class="portfolio-card__detail" data-i18n="portfolio.card4_detail">Decisions were based on incomplete information. Built data-driven forecasting and planning models.</p>
+            <div class="portfolio-card__divider"></div>
+            <div class="portfolio-card__kpi-results" data-i18n="portfolio.card4_kpi">+22% planning accuracy</div>
+          </div>
+
+          <!-- CARD 5 — DIGITAL -->
+          <div class="portfolio-card">
+            <div class="portfolio-card__header">
+              <div class="portfolio-card__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
+              </div>
+              <span class="portfolio-card__category" data-i18n="portfolio.card5_cat">DIGITAL</span>
+            </div>
+            <h3 class="portfolio-card__title" data-i18n="portfolio.card5_title">End-to-End Process Digitalization</h3>
+            <p class="portfolio-card__problem" data-i18n="portfolio.card5_problem">Manual, paper-based processes limiting visibility and control.</p>
+            <div class="portfolio-card__divider"></div>
+            <p class="portfolio-card__detail" data-i18n="portfolio.card5_detail">Processes lacked structure and transparency. Digitized workflows and centralized operational data.</p>
+            <div class="portfolio-card__divider"></div>
+            <div class="portfolio-card__kpi-results" data-i18n="portfolio.card5_kpi">-50% manual work · full visibility</div>
+          </div>
+
+          <!-- CARD 6 — AI -->
+          <div class="portfolio-card">
+            <div class="portfolio-card__header">
+              <div class="portfolio-card__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <span class="portfolio-card__category" data-i18n="portfolio.card6_cat">AI / DECISION SUPPORT</span>
+            </div>
+            <h3 class="portfolio-card__title" data-i18n="portfolio.card6_title">AI-Based Decision Support System</h3>
+            <p class="portfolio-card__problem" data-i18n="portfolio.card6_problem">Slow and inconsistent decision-making across operations.</p>
+            <div class="portfolio-card__divider"></div>
+            <p class="portfolio-card__detail" data-i18n="portfolio.card6_detail">Decisions relied heavily on manual analysis. Implemented AI-based recommendations and anomaly detection.</p>
+            <div class="portfolio-card__divider"></div>
+            <div class="portfolio-card__kpi-results" data-i18n="portfolio.card6_kpi">+30% faster decisions · improved accuracy</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    </section>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founder Section: The Integrated Portrait -->
+    <section class="founder">
+      <div class="founder__container">
+        <div class="founder__content-wrap">
+          <h2 class="founder__vision-quote" data-i18n="founder.vision">
+            Founded by a professional with a background in Lean methodologies, operations, and data-driven performance improvement.
+          </h2>
+          
+          <div class="founder__credentials">
+            <p class="founder__cred-item" data-i18n="founder.cred_item1">Holds an MBA and a Six Sigma certification, with experience in optimizing processes and implementing digital and AI-enabled systems.</p>
+            <p class="founder__cred-item" data-i18n="founder.cred_item2">Focused on delivering practical, measurable results through structured execution.</p>
+          </div>
+
+          <div class="founder__identity">
+            <div class="founder__portrait">
+              <img src="static/founder.jpg" alt="Teymur Mammadov" class="founder__portrait-img">
+            </div>
+            <div class="founder__info">
+              <h3 class="founder__name-title">
+                Teymur Mammadov
+                <a href="https://www.linkedin.com/in/teymur1/" class="founder__linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                </a>
+              </h3>
+              <p class="founder__role-subtitle" data-i18n="founder.role">Founder & Strategic Lead, Operon</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer" id="contact">
+      
+      <!-- Tier 1: The "Upper Horizon" (CTA) -->
+      <div class="footer__cta">
+        <div class="footer__cta-container">
+          <h2 class="footer__cta-title" data-i18n="footer.cta_title">Ready to transform your operations?</h2>
+          <p class="footer__cta-desc" data-i18n="footer.cta_desc">Let's build your future-focused organization together.</p>
+          <a href="mailto:hello@operon.ai" class="footer__cta-btn" data-i18n="footer.cta_btn">Start a Conversation</a>
+        </div>
+      </div>
+
+      <div class="footer__container">
+        
+        <!-- Tier 2: The "Main Horizon" (Links) -->
+        <div class="footer__main">
+          
+          <!-- Column 1 -->
+          <div class="footer__col">
+            <h4 class="footer__col-title" data-i18n="footer.col_solutions">Solutions</h4>
+            <ul class="footer__list">
+              <li><a href="#solutions" data-i18n="solutions.tab_lean">Lean Methodology</a></li>
+              <li><a href="#solutions" data-i18n="solutions.tab_digital">Digitalization</a></li>
+              <li><a href="#solutions" data-i18n="solutions.tab_ai">AI Enablement</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="footer__col">
+            <h4 class="footer__col-title" data-i18n="footer.col_services">Services</h4>
+            <ul class="footer__list">
+              <li><a href="#" data-i18n="footer.service1">Strategic Consulting</a></li>
+              <li><a href="#" data-i18n="footer.service2">Process Mapping</a></li>
+              <li><a href="#" data-i18n="footer.service3">Automation Design</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3 -->
+          <div class="footer__col">
+            <h4 class="footer__col-title" data-i18n="footer.col_company">Company</h4>
+            <ul class="footer__list">
+              <li><a href="#" data-i18n="footer.company1">Our Team</a></li>
+              <li><a href="#" data-i18n="footer.company2">Careers</a></li>
+              <li><a href="#" data-i18n="footer.company3">News & Insights</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4 -->
+          <div class="footer__col">
+            <h4 class="footer__col-title" data-i18n="footer.col_connect">Connect</h4>
+            <div class="footer__socials">
+              <a href="#" aria-label="LinkedIn">LinkedIn</a>
+              <a href="#" aria-label="YouTube">YouTube</a>
+              <a href="#" aria-label="X">X (Twitter)</a>
+            </div>
+            <a href="mailto:hello@operon.ai" class="footer__email">hello@operon.ai</a>
+          </div>
+
+        </div>
+
+        <!-- Tier 3: The "Metadata Bar" -->
+        <div class="footer__bottom">
+          <div class="footer__logo-mark">operon</div>
+          <div class="footer__divider"></div>
+          <div class="footer__bottom-flex">
+            <p class="footer__copyright" data-i18n="footer.copyright">&copy; 2026 Operon. All rights reserved.</p>
+            <ul class="footer__legal-links">
+              <li><a href="#" data-i18n="footer.legal1">Privacy</a></li>
+              <li><a href="#" data-i18n="footer.legal2">Terms</a></li>
+              <li><a href="#" data-i18n="footer.legal3">Cookies</a></li>
+              <li><a href="#" data-i18n="footer.legal4">Accessibility</a></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+      
+      <!-- Decorative Background Watermark -->
+      <div class="footer__watermark">operon</div>
+
+    </footer>
+  </main>
+
+  <script src="translations.js"></script>
+  <script src="main.js?v=1.1"></script>
+</body>
+</html>
